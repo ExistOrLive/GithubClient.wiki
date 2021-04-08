@@ -10,13 +10,13 @@
 
 3. 用户页面显示 Contribution (已完成)
 
-4. 辅助按钮功能 (进行中)
+4. 辅助按钮功能 (已完成)
 
 - 通过辅助按钮快速跳转搜索页面
 
 - 读取剪切板
 
-- 快速回到首页
+- 浅色深色模式切换
 
 <img src="https://gitee.com/existorlive/exist-or-live-pic/raw/master/IMG_4568.PNG" width="200"/>
 
